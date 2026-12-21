@@ -3,6 +3,8 @@
 **Target-Aware Retrieval, Attributed Evidence, and Contract-Constrained
 Extraction for LitTraceQA**
 
+[Paper (ACL Anthology)](https://aclanthology.org/2026.groundlm-1.86/) ·
+[arXiv preprint](https://arxiv.org/abs/2609.38861) ·
 [Project page](https://sachinkg12.github.io/trace/) ·
 [Reproduction guide](docs/reproduction.md) ·
 [Results](docs/results.md) ·
@@ -158,5 +160,7 @@ TRACE source is MIT licensed. The vendored organizer validator and LitTraceQA
 benchmark files are CC BY-NC 4.0. Source PDFs remain under their publishers'
 terms and are downloaded from original URLs rather than redistributed.
 
-Please cite the GroundLM 2026 system paper; metadata is provided in
-[`CITATION.cff`](CITATION.cff).
+Please cite the [published GroundLM 2026 paper](https://aclanthology.org/2026.groundlm-1.86/)
+using DOI `10.18653/2026.groundlm-1.86`.
+[Download BibTeX](https://aclanthology.org/2026.groundlm-1.86.bib) or use
+the preferred citation in [`CITATION.cff`](CITATION.cff).

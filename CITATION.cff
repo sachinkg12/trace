@@ -16,3 +16,20 @@ authors:
 repository-code: "https://github.com/sachinkg12/trace"
 url: "https://sachinkg12.github.io/trace/"
 license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "TRACE: Target-Aware Retrieval, Attributed Evidence, and Contract-Constrained Extraction for LitTraceQA"
+  authors:
+    - family-names: Gupta
+      given-names: Sachin
+    - family-names: Godara
+      given-names: Divya
+  collection-title: "Proceedings of the 1st Workshop on Grounding Language Models: Learning Faithfully and Efficiently (GroundLM 2026)"
+  publisher:
+    name: Association for Computational Linguistics
+  year: 2026
+  month: 10
+  start: 1179
+  end: 1186
+  doi: 10.18653/2026.groundlm-1.86
+  url: https://aclanthology.org/2026.groundlm-1.86/
